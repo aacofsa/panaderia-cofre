@@ -13,7 +13,7 @@ export class AppComponent implements OnInit {
   ngOnInit() {
     setTimeout(() => {
       this.cargando = false;
-    }, 3500); 
+    }, 1500); 
   }
 
   irASeccion(id: string): void {
