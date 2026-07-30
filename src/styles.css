@@ -1,1 +1,45 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@600&family=Playfair+Display:wght@800&display=swap');
+
+@import "tailwindcss";
+
+html {
+  @apply scroll-smooth;
+}
+
+.font-artesanal {
+  font-family: 'Caveat', cursive;
+  letter-spacing: 0.02em;
+}
+
+.font-tradicional {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 0.03em;
+}
+
+.font-moderno {
+  font-family: 'Fredoka', sans-serif;
+  letter-spacing: 0.04em;
+}
+
+@keyframes flotar {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-25px) scale(1.08);
+  }
+}
+
+.animar-flotar {
+  animation: flotar 8s ease-in-out infinite;
+}
+
+.animar-flotar-lento {
+  animation: flotar 12s ease-in-out infinite 2s;
+}
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}

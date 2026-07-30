@@ -1,0 +1,43 @@
+:host {
+  display: block;
+  margin-top: -24px; 
+}
+@keyframes onda-calor {
+  0% {
+    background-position: 0% 50%;
+    transform: scale(1);
+  }
+  50% {
+    background-position: 100% 50%;
+    transform: scale(1.03);
+  }
+  100% {
+    background-position: 0% 50%;
+    transform: scale(1);
+  }
+}
+
+@keyframes latido-luz {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+    opacity: 0.5;
+  }
+  50% {
+    transform: translateY(-35px) scale(1.25);
+    opacity: 0.8;
+  }
+}
+
+.fondo-vivo {
+  background: linear-gradient(120deg, #451a03, #78350f, #92400e, #78350f, #451a03);
+  background-size: 400% 400%;
+  animation: onda-calor 10s ease infinite;
+}
+
+.esfera-dinamica-1 {
+  animation: latido-luz 5s ease-in-out infinite;
+}
+
+.esfera-dinamica-2 {
+  animation: latido-luz 6s ease-in-out infinite 1.5s;
+}
